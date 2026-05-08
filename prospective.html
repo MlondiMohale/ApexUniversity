@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Prospective Students</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="top-bar">
+    <h1>Apex University</h1>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      ☰
+    </div>
+
+    <input type="text" id="search" placeholder="Search..." onkeyup="searchRedirect(event)">
+  </div>
+
+  <nav id="navMenu">
+    <a href="index.html">Home</a>
+    <a href="prospective.html">Prospective Students</a>
+    <a href="student-dashboard.html">Current Students</a>
+    <a href="faculty.html">Faculty & Staff</a>
+    <a href="academics.html">Academics</a>
+    <a href="library.html">Library</a>
+    <a href="directory.html">Directory</a>
+    <a href="news.html">News & Events</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<div class="breadcrumb">
+  Home > Prospective Students
+</div>
+
+<section class="content">
+  <h2>Prospective Students</h2>
+
+  <div class="grid">
+    <div class="card">
+      <h3>Why Choose Us</h3>
+      <p>Top-ranked programs, experienced faculty, and modern facilities.</p>
+    </div>
+
+    <div class="card" onclick="location.href='program.html'">
+      <h3>Programs A–Z</h3>
+      <p>Explore degrees in Science, Technology, Business, and Arts.</p>
+    </div>
+
+    <div class="card">
+      <h3>Admission Requirements</h3>
+      <p>Minimum 5 passes including Mathematics and English.</p>
+    </div>
+
+    <div class="card">
+      <h3>Tuition & Fees</h3>
+      <p>Affordable fees with flexible payment options.</p>
+    </div>
+
+    <div class="card">
+      <h3>Campus Tours</h3>
+      <p>Visit our campus and experience student life.</p>
+    </div>
+  </div>
+
+  <button>Apply Now</button>
+</section>
+
+<footer>
+  <div class="footer-container">
+
+    <div class="footer-section">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="academics.html">Academics</a>
+      <a href="program.html">Programs</a>
+      <a href="library.html">Library</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Students</h3>
+      <a href="student-dashboard.html">Dashboard</a>
+      <a href="registration.html">Registration</a>
+      <a href="payment.html">Fees</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Resources</h3>
+      <a href="directory.html">Directory</a>
+      <a href="news.html">News</a>
+      <a href="about.html">About</a>
+    </div>
+
+    <div class="footer-section">
+      <h3>Contact</h3>
+      <p>Email: info@apexuniversity.edu</p>
+      <p>Phone: +268 123 4567</p>
+    </div>
+
+  </div>
+
+  <p class="footer-bottom">
+    © 2026 Apex University
+  </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
